@@ -28,23 +28,15 @@ The game provides hints after every incorrect guess, helping the player identify
 
 ## 🚀 How to Run the Project
 
-1. Clone this repository:
+**GitHub Repository:** https://github.com/subha728/number-guessing-game
 
-   ```bash
-   git clone YOUR_REPOSITORY_URL
-   ```
-
-2. Navigate to the project folder:
-
-   ```bash
-   cd python-number-guessing-game
-   ```
-
-3. Run the Python program:
-
-   ```bash
-   python number_guessing_game.py
-   ```
+1. Open the [GitHub Repository](https://github.com/subha728/number-guessing-game).
+2. Click **Code → Download ZIP**.
+3. Extract the downloaded ZIP file.
+4. Open the extracted project folder in Spyder IDE.
+5. Open `noguess.py`.
+6. Click the **Run (▶)** button or press `F5`.
+7. Follow the instructions in the console to play the game!
 
 ## 🎮 How to Play
 
